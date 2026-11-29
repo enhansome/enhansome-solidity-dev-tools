@@ -10,21 +10,21 @@
 
 * *[Truffle](https://github.com/trufflesuite/truffle) ⚠️ Archived*
 
-* *[Foundry](https://github.com/foundry-rs/foundry) ⭐ 10,781 | 🐛 271 | 🌐 Rust | 📅 2026-11-28*
+* *[Foundry](https://github.com/foundry-rs/foundry) ⭐ 10,783 | 🐛 274 | 🌐 Rust | 📅 2026-11-29*
 
-* *[Hardhat](https://github.com/NomicFoundation/hardhat) ⭐ 8,523 | 🐛 544 | 🌐 TypeScript | 📅 2026-11-26*
+* *[Hardhat](https://github.com/NomicFoundation/hardhat) ⭐ 8,522 | 🐛 545 | 🌐 TypeScript | 📅 2026-11-26*
 
 * *[Brownie](https://github.com/eth-brownie/brownie) ⭐ 2,713 | 🐛 402 | 🌐 C | 📅 2026-11-23*
 
 * *[Dapptools](https://github.com/dapphub/dapptools) ⭐ 2,120 | 🐛 171 | 🌐 Haskell | 📅 2025-02-25*
 
-* *[Ape](https://github.com/ApeWorX/ape) ⭐ 1,058 | 🐛 216 | 🌐 Python | 📅 2026-11-24*
+* *[Ape](https://github.com/ApeWorX/ape) ⭐ 1,058 | 🐛 218 | 🌐 Python | 📅 2026-11-24*
 
 * *[thirdweb](https://github.com/thirdweb-dev)*
 
 ## Static Analysis & Symbolic Execution
 
-* *[Slither](https://github.com/crytic/slither) ⭐ 6,423 | 🐛 527 | 🌐 Python | 📅 2026-11-18*
+* *[Slither](https://github.com/crytic/slither) ⭐ 6,421 | 🐛 529 | 🌐 Python | 📅 2026-11-18*
 
 * *[Manticore](https://github.com/trailofbits/manticore) ⚠️ Archived*
 
@@ -46,7 +46,7 @@
 
 * *[Ityfuzz](https://github.com/fuzzland/ityfuzz) ⭐ 1,121 | 🐛 64 | 🌐 Rust | 📅 2025-12-10*
 
-* *[Medusa](https://github.com/crytic/medusa) ⭐ 502 | 🐛 85 | 🌐 Go | 📅 2026-10-28*
+* *[Medusa](https://github.com/crytic/medusa) ⭐ 500 | 🐛 85 | 🌐 Go | 📅 2026-10-28*
 
 * *[FuzzyDefi](https://github.com/0xNazgul/fuzzydefi) ⭐ 197 | 🐛 0 | 🌐 Solidity | 📅 2023-11-07*
 
@@ -64,7 +64,7 @@
 
 ## Decompilers and Disassemblers
 
-* *[Heimdall](https://github.com/Jon-Becker/heimdall-rs) ⭐ 1,647 | 🐛 49 | 🌐 Rust | 📅 2026-11-28*
+* *[Heimdall](https://github.com/Jon-Becker/heimdall-rs) ⭐ 1,648 | 🐛 47 | 🌐 Rust | 📅 2026-11-29*
 
 * *[ETK](https://github.com/quilt/etk/) ⭐ 357 | 🐛 40 | 🌐 Rust | 📅 2024-06-21*
 
@@ -94,4 +94,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
