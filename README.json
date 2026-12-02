@@ -19,7 +19,7 @@
             "open_issues": 527,
             "owner": "ConsenSys-archive",
             "repo": "truffle",
-            "stars": 13897,
+            "stars": 13898,
             "topics": [
               "blockchain",
               "ethereum",
@@ -46,11 +46,11 @@
             "id": 404320053,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T21:52:57Z",
-            "open_issues": 289,
+            "last_commit": "2026-12-02T09:03:32Z",
+            "open_issues": 276,
             "owner": "foundry-rs",
             "repo": "foundry",
-            "stars": 10785,
+            "stars": 10794,
             "topics": [
               "alloy",
               "blockchain",
@@ -88,11 +88,11 @@
             "id": 129558668,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T17:20:59Z",
-            "open_issues": 544,
+            "last_commit": "2026-12-01T16:10:40Z",
+            "open_issues": 542,
             "owner": "NomicFoundation",
             "repo": "hardhat",
-            "stars": 8524,
+            "stars": 8526,
             "topics": [
               "blockchain",
               "dapps",
@@ -121,7 +121,7 @@
             "language": "C",
             "license": "MIT",
             "last_commit": "2026-11-23T22:52:29Z",
-            "open_issues": 402,
+            "open_issues": 403,
             "owner": "eth-brownie",
             "repo": "brownie",
             "stars": 2713,
@@ -216,10 +216,10 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-18T22:54:08Z",
-            "open_issues": 531,
+            "open_issues": 533,
             "owner": "crytic",
             "repo": "slither",
-            "stars": 6422,
+            "stars": 6424,
             "topics": [
               "ethereum",
               "solidity",
@@ -399,7 +399,7 @@
             "id": 101585932,
             "language": "Haskell",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T23:36:52Z",
+            "last_commit": "2026-12-01T20:48:26Z",
             "open_issues": 105,
             "owner": "crytic",
             "repo": "echidna",
@@ -566,8 +566,8 @@
             "id": 107120334,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-10T21:33:26Z",
-            "open_issues": 18,
+            "last_commit": "2026-12-01T17:18:38Z",
+            "open_issues": 19,
             "owner": "protofire",
             "repo": "solhint",
             "stars": 1129,
@@ -634,7 +634,7 @@
             "open_issues": 47,
             "owner": "Jon-Becker",
             "repo": "heimdall-rs",
-            "stars": 1648,
+            "stars": 1650,
             "topics": [
               "cfg",
               "decoder",
@@ -700,7 +700,7 @@
             "open_issues": 17,
             "owner": "naddison36",
             "repo": "sol2uml",
-            "stars": 1322,
+            "stars": 1321,
             "topics": []
           },
           "first_seen": "2026-08-28T21:27:19.968Z"
@@ -721,7 +721,7 @@
             "open_issues": 10,
             "owner": "harnesslabs",
             "repo": "arbiter",
-            "stars": 749,
+            "stars": 750,
             "topics": [
               "rust",
               "simulation-framework"
@@ -866,7 +866,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:08:36.056Z",
+    "last_updated": "2026-12-02T09:07:23.527Z",
     "original_repository_info": {
       "archived": false,
       "description": "Quick awesome repo to track dev tools in the solidity eco.  There are a quite a few now, and I am sure that there are more that I am missing.  Put them here! ",
